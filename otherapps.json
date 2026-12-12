@@ -1,14 +1,14 @@
 [
   {
-    "name": "DevVault",
-    "slug": "devvault",
-    "icon": "./file_00000000ea80820bbc25abd2056dae0e.png",
-    "link": "https://www.dropbox.com/scl/fi/lnwi025ihf4yt7wt7br43/DevVault-v1.1.apk?rlkey=kyyift37kt1rr7cy7qm5645vb&st=y3tnryhm&dl=1",
+    "name": "Zyx G",
+    "slug": "zyxgtool",
+    "icon": "./ic_launcher.png",
+    "link": "./Zyx G_1.0.3.apk",
     "available": true,
     "version": "Latest",
     "category": "Android Utility Tools",
-    "description": "Explore DevVault, view its app information, and open the official download source.",
-    "descriptionMM": "DevVault ၏ app information ကိုကြည့်ရှုပြီး official download source သို့ ဝင်ရောက်နိုင်ပါသည်။",
+    "description": "Explore Zyx, view its app information, and open the official download source.",
+    "descriptionMM": "Zyx ၏ app information ကိုကြည့်ရှုပြီး official download source သို့ ဝင်ရောက်နိုင်ပါသည်။",
     "features": [
       "Official download source",
       "Simple and focused experience",
