@@ -3,7 +3,7 @@
     "name": "Zyx G",
     "slug": "zyxgtool",
     "icon": "./ic_launcher.png",
-    "link": "./release.apk",
+    "link": "./ZyxG-release.apk",
     "available": true,
     "version": "Latest",
     "category": "Android Utility Tools",
